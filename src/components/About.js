@@ -1,5 +1,6 @@
 "use client";
 import { motion } from "framer-motion";
+import Image from "next/image";
 
 export default function About() {
   return (
@@ -9,10 +10,12 @@ export default function About() {
     >
 
       <div className="flex justify-center mb-6">
-        <img
+        <Image
           src="/profile.jpg"
           alt="Parth Soni"
-          className="w-32 h-32 rounded-full border-4 border-accent"
+          width={150}
+          height={150}
+          className="rounded-full border-4 border-accent"
         />
       </div>
 
@@ -22,7 +25,7 @@ export default function About() {
         transition={{ duration: 0.8 }}
         className="text-gray-300 leading-relaxed text-lg"
       >
-        I'm a <span className="text-accent">Backend Software Engineer</span> with 2+ years of
+        I&apos;m a <span className="text-accent">Backend Software Engineer</span> with 2+ years of
         experience building distributed systems, deploying LLMs, and developing
         cloud-native services. I love solving complex engineering problems and
         building products that make an impact.
