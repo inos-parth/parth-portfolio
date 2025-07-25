@@ -14,14 +14,17 @@ export default function Hero() {
         Hi, my name is
       </motion.p>
 
-      <motion.h1
+      {/* Name with motion and link */}
+      <motion.a
+        href="#about"
         initial={{ opacity: 0, x: -50 }}
         animate={{ opacity: 1, x: 0 }}
         transition={{ duration: 0.8 }}
-        className="text-4xl md:text-6xl font-bold mb-4"
+        whileHover={{ scale: 1.1 }}
+        className="text-4xl md:text-6xl font-bold mb-4 text-light hover:text-accent transition"
       >
         Parth Soni
-      </motion.h1>
+      </motion.a>
 
       <motion.h2
         initial={{ opacity: 0, x: -50 }}
@@ -42,6 +45,8 @@ export default function Hero() {
         distributed systems, deploying LLMs, and developing cloud-native
         services.
       </motion.p>
+
+      
     </section>
   );
 }

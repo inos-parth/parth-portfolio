@@ -1,6 +1,7 @@
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-import Navbar from "../components/Navbar";
+import Navbar from "../components/SidebarNav";
+import CursorGlow from "../components/CursorGlow";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -22,7 +23,7 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <body className="bg-dark text-light font-sans">
-        <Navbar />
+        <CursorGlow />
         <main className="pt-20">{children}</main>
       </body>
     </html>

@@ -10,14 +10,26 @@ export default function About() {
     >
 
       <div className="flex justify-center mb-6">
-        <Image
-          src="/profile.jpg"
-          alt="Parth Soni"
-          width={150}
-          height={150}
-          className="rounded-full border-4 border-accent"
-        />
-      </div>
+  <motion.div
+    whileHover={{
+      scale: 1.08,
+      boxShadow: "0 0 25px rgba(14,165,233,0.5)", // Teal glow
+      y: -6, // Lift effect
+    }}
+    transition={{ type: "spring", stiffness: 300 }}
+    className="rounded-full overflow-hidden border-4 border-accent w-32 h-32"
+    style={{ perspective: "1000px" }}
+  >
+    <Image
+      src="/profile.jpg"
+      alt="Parth Soni"
+      width={128}
+      height={128}
+      className="rounded-full object-cover"
+    />
+  </motion.div>
+</div>
+
 
       <motion.p
         initial={{ opacity: 0 }}

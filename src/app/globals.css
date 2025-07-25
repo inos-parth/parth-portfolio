@@ -23,7 +23,28 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+  background: radial-gradient(circle at 20% 30%, #0f172a, #000) no-repeat;
+  background-size: 200% 200%;
+  animation: gradientShift 10s ease infinite;
 }
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+@keyframes gradientShift {
+  0% {
+    background-position: 20% 30%;
+  }
+  50% {
+    background-position: 80% 70%;
+  }
+  100% {
+    background-position: 20% 30%;
+  }
+}
+
+
